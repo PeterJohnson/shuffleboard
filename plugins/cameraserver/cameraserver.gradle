@@ -39,6 +39,12 @@ dependencies {
     runtimeOnly group: "org.bytedeco.javacpp-presets", name: "opencv", version: "3.4.1-$javaCppVersion", classifier: wpilibTools.platformMapper.javaCppClassifier
 }
 
+test {
+    testLogging {
+        exceptionFormat = 'full'
+    }
+}
+
 def testNativeConfigName = 'wpilibTestNatives'
 def testNativeConfig = configurations.create(testNativeConfigName)
 
